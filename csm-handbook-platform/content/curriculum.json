@@ -1,0 +1,2067 @@
+{
+  "phases": [
+    {
+      "id": "phase_foundations",
+      "order": 1,
+      "label": "Year 1",
+      "title": "Foundations",
+      "theme": "The cell, the neuron, the synapse, the anatomy, the gene, the immune system, the body, the statistics",
+      "endOfYearOutcome": "Explain a drug's mechanism below the receptor; localise a lesion; read a genome-wide association study; describe the baroreflex and the inflammatory reflex; judge whether a study is likely to be true.",
+      "bufferBlock": {
+        "weeks": 4,
+        "weekRange": {
+          "start": 49,
+          "end": 52
+        },
+        "activities": [
+          "Sit the 50-question closed-book self-examination you wrote",
+          "Reread the blocks whose questions you failed",
+          "Reread the first ten patient-in-state pages you wrote and note what you would now add"
+        ]
+      }
+    },
+    {
+      "id": "phase_systems_development",
+      "order": 2,
+      "label": "Year 2",
+      "title": "Systems, Dynamics, Development, Evolution, and the Physics of Measurement",
+      "theme": "Systems neuroscience, oscillations, computation, developmental neurobiology, evolution, ancient DNA, and measurement physics",
+      "endOfYearOutcome": "Describe how a network destabilises and what an oscillation indexes; narrate the construction of a cortex and the reasons for its fragility; read an EEG trace and an MRI sequence for what they can and cannot show.",
+      "bufferBlock": {
+        "weeks": 4,
+        "weekRange": {
+          "start": 101,
+          "end": 104
+        },
+        "activities": [
+          "Sit your 50-question closed-book self-examination",
+          "Reread the Year 1 and Year 2 patient-in-state pages and add a sentence on the network, oscillatory, developmental, and autonomic state of each patient (noting where each ends in 'not measured')"
+        ]
+      }
+    },
+    {
+      "id": "phase_disease_body",
+      "order": 3,
+      "label": "Year 3",
+      "title": "Disease, the Body, and the Interface",
+      "theme": "Glia, the barrier, the fluid compartments, internal medicine, genetics in depth, pharmacology, and neurodegeneration",
+      "endOfYearOutcome": "Name and distinguish the main microglial and astrocytic states without using M1/M2 or A1/A2; explain the glymphatic and meningeal-lymphatic arguments and their limits; work up a patient with an atypical or treatment-refractory psychiatric presentation for medical and neurological disease; apply the fifth-decade rule.",
+      "bufferBlock": {
+        "weeks": 4,
+        "weekRange": {
+          "start": 153,
+          "end": 156
+        },
+        "activities": [
+          "Sit your 50-question closed-book self-examination",
+          "Re-examine the same patient-in-state pages and revise the load, interface, autonomic, and comorbidity formulations"
+        ]
+      }
+    },
+    {
+      "id": "phase_code_clinic",
+      "order": 4,
+      "label": "Year 4",
+      "title": "The Code, the Clinic, and the Synthesis",
+      "theme": "The multiaxial cerebrospinal code, output families, treatment as perturbation, and clinical consolidation",
+      "endOfYearOutcome": "Write a complete multiaxial cerebrospinal code for a real clinical case in thirty minutes, defend every field and every uncertainty tag, and explain why the handbook is structured as it is.",
+      "bufferBlock": null
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_cell_energy",
+      "phaseId": "phase_foundations",
+      "order": 1,
+      "label": "Quarter 1",
+      "title": "The cell, the neuron, and the economics of energy",
+      "weekRange": {
+        "start": 1,
+        "end": 12
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [],
+      "auditCompressionIds": [
+        "audit_membrane_physiology",
+        "audit_cell_signalling",
+        "audit_energy_metabolism"
+      ],
+      "assignments": [
+        {
+          "id": "assign_y1q1_alberts",
+          "refId": "ref_alberts_2022",
+          "scope": "Chapters on proteins, reading the genome and gene expression, membrane structure and small-molecule transport, intracellular compartments/protein sorting/membrane traffic, mitochondrion, cell signalling, cytoskeleton, and cell death (~1 chapter/week)",
+          "weekRange": {
+            "start": 1,
+            "end": 8
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q1_kandel_p1",
+          "refId": "ref_kandel_2021",
+          "scope": "Part I: Overall perspective",
+          "weekRange": {
+            "start": 1,
+            "end": 2
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q1_kandel_p2",
+          "refId": "ref_kandel_2021",
+          "scope": "Part II: Cell and molecular biology of the cells of the nervous system (cells, ion channels, membrane potential, action potential)",
+          "weekRange": {
+            "start": 3,
+            "end": 8
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q1_lehninger",
+          "refId": "ref_nelson_2021",
+          "scope": "Metabolism chapters: glycolysis, citric acid cycle, oxidative phosphorylation, fatty-acid and ketone-body metabolism, amino-acid metabolism",
+          "weekRange": {
+            "start": 9,
+            "end": 12
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q1_picard",
+          "refId": "ref_picard_2014",
+          "scope": "Full paper: mitochondrial allostatic load",
+          "weekRange": {
+            "start": 9,
+            "end": 9
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q1_kullmann",
+          "refId": "ref_kullmann_2016",
+          "scope": "Full paper: brain insulin resistance",
+          "weekRange": {
+            "start": 11,
+            "end": 11
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y1q1_sleep_dep_neuron",
+          "title": "24-hour sleep deprivation inside a cortical neuron",
+          "description": "Write a one-page account of what happens inside a cortical neuron, at the level of organelles and signalling, during twenty-four hours of total sleep deprivation; keep it to compare against Year 3."
+        }
+      ]
+    },
+    {
+      "id": "unit_synapse_anatomy_pharm",
+      "phaseId": "phase_foundations",
+      "order": 2,
+      "label": "Quarter 2",
+      "title": "Synapses, circuits in anatomy, and the first pharmacology",
+      "weekRange": {
+        "start": 13,
+        "end": 24
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "neurology"
+      ],
+      "auditCompressionIds": [
+        "audit_neuroanatomy",
+        "audit_synaptic_physiology"
+      ],
+      "assignments": [
+        {
+          "id": "assign_y1q2_kandel_p3",
+          "refId": "ref_kandel_2021",
+          "scope": "Part III: Synaptic transmission (overview, directly gated transmission, synaptic integration, modulation by second messengers, transmitter release, transmitters)",
+          "weekRange": {
+            "start": 13,
+            "end": 18
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q2_blumenfeld_p1",
+          "refId": "ref_blumenfeld_2022",
+          "scope": "Introductory chapters, neurological examination, neuroradiology, motor and somatosensory pathways, roots and plexuses, hemispheres and vascular supply, visual system (~1 chapter/week)",
+          "weekRange": {
+            "start": 13,
+            "end": 24
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q2_nestler_p1_p2",
+          "refId": "ref_nestler_2020",
+          "scope": "Part 1 (fundamentals: cellular communication, synaptic transmission, signal transduction, gene expression) and Part 2 (neural substrates of drug action). Do not read Part 3 yet.",
+          "weekRange": {
+            "start": 19,
+            "end": 24
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y1q2_drug_below_cleft",
+          "title": "Two-page drug mechanism below the synaptic cleft",
+          "description": "Take one drug you prescribe every week (antidepressant, antipsychotic, or lithium) and write two pages on its mechanism without mentioning a transmitter level in the synaptic cleft after the first paragraph."
+        }
+      ]
+    },
+    {
+      "id": "unit_genome_immune",
+      "phaseId": "phase_foundations",
+      "order": 3,
+      "label": "Quarter 3",
+      "title": "The genome and the immune system",
+      "weekRange": {
+        "start": 25,
+        "end": 36
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "genetics",
+        "immunology"
+      ],
+      "auditCompressionIds": [
+        "audit_genetics",
+        "audit_immunology"
+      ],
+      "assignments": [
+        {
+          "id": "assign_y1q3_blumenfeld_p2",
+          "refId": "ref_blumenfeld_2022",
+          "scope": "Remaining chapters: brainstem, cerebellum, basal ganglia, hypothalamus, limbic system, and higher cortical function",
+          "weekRange": {
+            "start": 25,
+            "end": 36
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_strachan",
+          "refId": "ref_strachan_2018",
+          "scope": "Chapters on gene structure and expression, genetic variation, single-gene disorders and phenotypic variability, gene regulation and epigenetics, complex disease and GWAS, genetic testing and variant interpretation (skip technology chapters on first pass)",
+          "weekRange": {
+            "start": 25,
+            "end": 32
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_boyle",
+          "refId": "ref_boyle_2017",
+          "scope": "Full paper: omnigenic model of complex traits",
+          "weekRange": {
+            "start": 27,
+            "end": 27
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_richards",
+          "refId": "ref_richards_2015",
+          "scope": "Reference standard: ACMG/AMP variant-classification guidelines",
+          "weekRange": {
+            "start": 29,
+            "end": 29
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_sullivan",
+          "refId": "ref_sullivan_2019",
+          "scope": "Full paper: genetic, genomic, cellular, and diagnostic architectures of psychiatric disorders",
+          "weekRange": {
+            "start": 30,
+            "end": 30
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_trubetskoy",
+          "refId": "ref_trubetskoy_2022",
+          "scope": "Full paper: common variants in schizophrenia (read side by side with Singh et al., 2022)",
+          "weekRange": {
+            "start": 31,
+            "end": 32
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_singh",
+          "refId": "ref_singh_2022",
+          "scope": "Full paper: rare coding variants in ten genes in schizophrenia (read side by side with Trubetskoy et al., 2022)",
+          "weekRange": {
+            "start": 31,
+            "end": 32
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_ding",
+          "refId": "ref_ding_2023",
+          "scope": "Full paper: polygenic-score accuracy across the genetic ancestry continuum",
+          "weekRange": {
+            "start": 32,
+            "end": 32
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_keller",
+          "refId": "ref_keller_2018",
+          "scope": "Full paper: evolutionary perspectives on psychiatric genetic risk",
+          "weekRange": {
+            "start": 32,
+            "end": 32
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q3_janeway",
+          "refId": "ref_murphy_2022",
+          "scope": "Parts I and II (basic concepts, innate immunity, antigen recognition) plus Part IV adaptive-response chapters as reading speed allows",
+          "weekRange": {
+            "start": 33,
+            "end": 36
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y1q3_immunology"
+        },
+        {
+          "id": "assign_y1q3_abbas",
+          "refId": "ref_abbas_2024",
+          "scope": "Gentler alternative to Janeway covering innate and adaptive immunity",
+          "weekRange": {
+            "start": 33,
+            "end": 36
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y1q3_immunology"
+        },
+        {
+          "id": "assign_y1q3_tracey",
+          "refId": "ref_tracey_2002",
+          "scope": "Full paper: the inflammatory reflex",
+          "weekRange": {
+            "start": 33,
+            "end": 36
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y1q3_genetic_db_tutorials",
+          "title": "Public genomic database tutorials (Week 32)",
+          "description": "Complete the one-hour front-page tutorials of the population variant database, the clinical variant database, and the genome-wide association catalogue."
+        },
+        {
+          "id": "task_y1q3_postinfectious_route",
+          "title": "Peripheral-to-central immune route trace",
+          "description": "For one patient with a post-infectious or inflammatory onset of any psychiatric output, write a page tracing the plausible route from the peripheral immune event to the change in brain state, naming each step inferred rather than observed."
+        }
+      ]
+    },
+    {
+      "id": "unit_body_stats",
+      "phaseId": "phase_foundations",
+      "order": 4,
+      "label": "Quarter 4",
+      "title": "The body, its brain, and the statistics that keep you honest",
+      "weekRange": {
+        "start": 37,
+        "end": 48
+      },
+      "nonSkippable": true,
+      "rotationOverrideTags": [
+        "general_medicine"
+      ],
+      "auditCompressionIds": [
+        "audit_autonomic_physiology"
+      ],
+      "assignments": [
+        {
+          "id": "assign_y1q4_boron",
+          "refId": "ref_boron_2017",
+          "scope": "Cardiovascular (baroreflex, arterial pressure), respiratory control, renal (fluid/electrolyte balance), endocrine whole, gastrointestinal (motility, enteric nervous system), and physiology of everyday life (metabolism, thermoregulation, exercise, ageing)",
+          "weekRange": {
+            "start": 37,
+            "end": 42
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_kandel_p6",
+          "refId": "ref_kandel_2021",
+          "scope": "Part VI: Brainstem, hypothalamus and autonomic control, emotion, motivation and reward, sleep and wakefulness",
+          "weekRange": {
+            "start": 37,
+            "end": 42
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_benarroch_1993",
+          "refId": "ref_benarroch_1993",
+          "scope": "Full paper: the central autonomic network",
+          "weekRange": {
+            "start": 37,
+            "end": 42
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_critchley",
+          "refId": "ref_critchley_2013",
+          "scope": "Full paper: visceral influences on brain and behavior",
+          "weekRange": {
+            "start": 37,
+            "end": 42
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_mcewen",
+          "refId": "ref_mcewen_2007",
+          "scope": "Full paper: physiology and neurobiology of stress, adaptation, and allostasis",
+          "weekRange": {
+            "start": 37,
+            "end": 42
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_motulsky",
+          "refId": "ref_motulsky_2018",
+          "scope": "Read whole (non-skippable statistics block)",
+          "weekRange": {
+            "start": 43,
+            "end": 48
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_ioannidis",
+          "refId": "ref_ioannidis_2005",
+          "scope": "Bias autopsy paper 1",
+          "weekRange": {
+            "start": 43,
+            "end": 48
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_button",
+          "refId": "ref_button_2013",
+          "scope": "Bias autopsy paper 2",
+          "weekRange": {
+            "start": 43,
+            "end": 48
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_marek",
+          "refId": "ref_marek_2022",
+          "scope": "Bias autopsy paper 3",
+          "weekRange": {
+            "start": 43,
+            "end": 48
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y1q4_greenland",
+          "refId": "ref_greenland_2016",
+          "scope": "Bias autopsy paper 4",
+          "weekRange": {
+            "start": 43,
+            "end": 48
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y1q4_bias_autopsy",
+          "title": "Bias autopsy on three Quarter 3 papers",
+          "description": "Take the last three papers you read in Quarter 3 and write, for each, a two-hundred-word bias autopsy using the Chapter 3 checklist."
+        },
+        {
+          "id": "task_y1q4_self_hrv",
+          "title": "Self heart-rate variability orthostatic recording",
+          "description": "Measure your own heart-rate variability with a chest-strap monitor for five minutes lying and five minutes standing on three mornings, and write a page on what the numbers mean and what they cannot mean."
+        }
+      ]
+    },
+    {
+      "id": "unit_systems_networks",
+      "phaseId": "phase_systems_development",
+      "order": 1,
+      "label": "Quarter 1",
+      "title": "Systems neuroscience and the network domain",
+      "weekRange": {
+        "start": 53,
+        "end": 64
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "neurology"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y2q1_kandel_p4_p5",
+          "refId": "ref_kandel_2021",
+          "scope": "Part IV (perception) and Part V (movement) selectively: pain, cerebellum, and basal ganglia in full; sensory coding, visual pathway, vestibular system, and sensorimotor control for principles",
+          "weekRange": {
+            "start": 53,
+            "end": 58
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_kandel_p8",
+          "refId": "ref_kandel_2021",
+          "scope": "Part VIII: learning and memory, cellular mechanisms of implicit memory, hippocampus and explicit memory, language, decision-making, and consciousness",
+          "weekRange": {
+            "start": 59,
+            "end": 61
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_mesulam",
+          "refId": "ref_mesulam_2000",
+          "scope": "Chapter 1: large-scale networks and the association cortex",
+          "weekRange": {
+            "start": 59,
+            "end": 61
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_sporns",
+          "refId": "ref_sporns_2010",
+          "scope": "Networks of the Brain (prose introduction to network science)",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_fornito_book",
+          "refId": "ref_fornito_2016",
+          "scope": "First half: nodes and edges, connectivity matrices, degree and strength, centrality and hubs, modularity",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_bullmore",
+          "refId": "ref_bullmore_2009",
+          "scope": "Full paper: graph-theoretical brain networks",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_bassett",
+          "refId": "ref_bassett_2017",
+          "scope": "Full paper: network neuroscience",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_fornito_2015",
+          "refId": "ref_fornito_2015",
+          "scope": "Full paper: connectomics of brain disorders",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_crossley",
+          "refId": "ref_crossley_2014",
+          "scope": "Full paper: hubs of the human connectome in brain disorders",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q1_edelman",
+          "refId": "ref_edelman_2001",
+          "scope": "Full paper: degeneracy and complexity in biological systems",
+          "weekRange": {
+            "start": 62,
+            "end": 64
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y2q1_network_honesty",
+          "title": "Network destabilisation map with zero-evidence honesty",
+          "description": "For one patient with a mixed presentation, draw the networks you believe are destabilised, state what evidence you have for each, and state plainly that it is zero."
+        }
+      ]
+    },
+    {
+      "id": "unit_oscillations_computation",
+      "phaseId": "phase_systems_development",
+      "order": 2,
+      "label": "Quarter 2",
+      "title": "Oscillations, excitation and inhibition, and computation",
+      "weekRange": {
+        "start": 65,
+        "end": 76
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "neurophysiology"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y2q2_buzsaki",
+          "refId": "ref_buzsaki_2006",
+          "scope": "Read whole",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_uhlhaas",
+          "refId": "ref_uhlhaas_2012",
+          "scope": "Full paper: neuronal dynamics in neuropsychiatric disorders",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_llinas",
+          "refId": "ref_llinas_1999",
+          "scope": "Full paper: thalamocortical dysrhythmia",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_sohal",
+          "refId": "ref_sohal_2019",
+          "scope": "Full paper: excitation–inhibition balance as a framework",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_hu",
+          "refId": "ref_hu_2014",
+          "scope": "Full paper: fast-spiking parvalbumin+ GABAergic interneurons",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_donoghue_2020",
+          "refId": "ref_donoghue_2020",
+          "scope": "Full paper: parameterizing periodic and aperiodic neural power spectra",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_donoghue_2025",
+          "refId": "ref_donoghue_2025",
+          "scope": "Full paper: systematic review of aperiodic neural activity in clinical populations",
+          "weekRange": {
+            "start": 65,
+            "end": 70
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_dayan",
+          "refId": "ref_dayan_2001",
+          "scope": "Route 1: chapters on neural encoding, decoding, model neurons, and network models (skip derivations on first pass)",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y2q2_computation"
+        },
+        {
+          "id": "assign_y2q2_gerstner",
+          "refId": "ref_gerstner_2014",
+          "scope": "Route 2 (free online, paired with Neuromatch): Neuronal Dynamics with interactive exercises",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y2q2_computation"
+        },
+        {
+          "id": "assign_y2q2_neuromatch",
+          "refId": "ref_van_viegen_2021",
+          "scope": "Route 2 (paired with Gerstner): two-week browser-based Neuromatch computational neuroscience tutorials",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y2q2_computation"
+        },
+        {
+          "id": "assign_y2q2_huys",
+          "refId": "ref_huys_2016",
+          "scope": "Full paper: computational psychiatry",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_friston",
+          "refId": "ref_friston_2010",
+          "scope": "Full paper: the free-energy principle",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_krakauer",
+          "refId": "ref_krakauer_2017",
+          "scope": "Full paper: neuroscience needs behavior",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q2_sterling",
+          "refId": "ref_sterling_2015",
+          "scope": "If time allows (2-hour/day track): Principles of Neural Design",
+          "weekRange": {
+            "start": 71,
+            "end": 76
+          },
+          "track": "two_hour_optional",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y2q2_raw_eeg_read",
+          "title": "Raw EEG trace vs. written report",
+          "description": "For one patient with an available electroencephalogram, obtain the raw record, sit with whoever reads it, and write a page on what the trace shows that the report does not say."
+        }
+      ]
+    },
+    {
+      "id": "unit_development_evolution",
+      "phaseId": "phase_systems_development",
+      "order": 3,
+      "label": "Quarter 3",
+      "title": "How the brain is built, and why it is built that way",
+      "weekRange": {
+        "start": 77,
+        "end": 88
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "paediatrics",
+        "child_psychiatry"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y2q3_sanes",
+          "refId": "ref_sanes_2019",
+          "scope": "Read whole: induction, patterning, neurogenesis, migration, differentiation, axon guidance, target selection, cell death, synaptogenesis, refinement, development of behaviour",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_kandel_p7",
+          "refId": "ref_kandel_2021",
+          "scope": "Part VII: development and sexual differentiation of the nervous system",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_rakic",
+          "refId": "ref_rakic_2009",
+          "scope": "Full paper: evolution of the neocortex from developmental biology",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_kang",
+          "refId": "ref_kang_2011",
+          "scope": "Full paper: spatio-temporal transcriptome of the human brain",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_velmeshev",
+          "refId": "ref_velmeshev_2023",
+          "scope": "Full paper: single-cell analysis of prenatal and postnatal human cortical development",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_bethlehem",
+          "refId": "ref_bethlehem_2022",
+          "scope": "Full paper: brain charts for the human lifespan",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_barker",
+          "refId": "ref_barker_2007",
+          "scope": "Full paper: developmental origins theory",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_weinberger",
+          "refId": "ref_weinberger_1987",
+          "scope": "Full paper: neurodevelopmental hypothesis of schizophrenia",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_murray",
+          "refId": "ref_murray_1987",
+          "scope": "Full paper: is schizophrenia a neurodevelopmental disorder?",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_owen",
+          "refId": "ref_owen_2017",
+          "scope": "Full paper: schizophrenia and the neurodevelopmental continuum",
+          "weekRange": {
+            "start": 77,
+            "end": 82
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_striedter",
+          "refId": "ref_striedter_2020",
+          "scope": "Chapters on major vertebrate transitions, mammals, and primates",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_reich",
+          "refId": "ref_reich_2018",
+          "scope": "Read whole (including Indian subcontinent ancestry chapter)",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_nesse",
+          "refId": "ref_nesse_2019",
+          "scope": "Read whole",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_gluckman",
+          "refId": "ref_gluckman_2016",
+          "scope": "Chapters on evolutionary medicine principles (mismatch, life history, trade-offs) and developmental origins of disease",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y2q3_evolution"
+        },
+        {
+          "id": "assign_y2q3_stearns",
+          "refId": "ref_stearns_2016",
+          "scope": "Alternative to Gluckman for evolutionary medicine principles and developmental origins",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "alternative",
+          "alternativeGroupId": "alt_y2q3_evolution"
+        },
+        {
+          "id": "assign_y2q3_herculano",
+          "refId": "ref_herculano_houzel_2009",
+          "scope": "Evolution anchor paper 1: neuronal scaling rules",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_sousa",
+          "refId": "ref_sousa_2017",
+          "scope": "Evolution anchor paper 2: evolution of human nervous system",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_pollen",
+          "refId": "ref_pollen_2023",
+          "scope": "Evolution anchor paper 3: tools for human-specific genetics",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_florio",
+          "refId": "ref_florio_2015",
+          "scope": "Evolution anchor paper 4: ARHGAP11B basal progenitor expansion",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_pinson",
+          "refId": "ref_pinson_2022",
+          "scope": "Evolution anchor paper 5: human TKTL1 frontal neurogenesis",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_iwata",
+          "refId": "ref_iwata_2023",
+          "scope": "Evolution anchor paper 6: mitochondrial metabolism and developmental tempo",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_zeberg",
+          "refId": "ref_zeberg_2024",
+          "scope": "Evolution anchor paper 7: genetic changes in Neanderthals, Denisovans, modern humans",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_irving_pease",
+          "refId": "ref_irving_pease_2024",
+          "scope": "Evolution anchor paper 8: selection landscape of ancient Eurasians",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_srinivasan",
+          "refId": "ref_srinivasan_2016",
+          "scope": "Evolution anchor paper 9a: human-evolution markers enriched in schizophrenia",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q3_simonti",
+          "refId": "ref_simonti_2016",
+          "scope": "Evolution anchor paper 9b: phenotypic legacy of Neanderthal admixture",
+          "weekRange": {
+            "start": 83,
+            "end": 88
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y2q3_evolution_psychosis_essay",
+          "title": "2,000-word evolutionary-developmental essay",
+          "description": "Write a two-thousand-word essay titled 'Why a brain built this way was always going to produce psychosis in some of its owners', with a confidence label on every paragraph."
+        }
+      ]
+    },
+    {
+      "id": "unit_measurement_physics",
+      "phaseId": "phase_systems_development",
+      "order": 4,
+      "label": "Quarter 4",
+      "title": "The physics and the reading of instruments",
+      "weekRange": {
+        "start": 89,
+        "end": 100
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "neurophysiology",
+        "imaging",
+        "sleep"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y2q4_huettel",
+          "refId": "ref_huettel_2014",
+          "scope": "Chapters on MR physics, origin of BOLD signal, experimental design, preprocessing, statistical analysis, connectivity, and neurovascular coupling",
+          "weekRange": {
+            "start": 89,
+            "end": 93
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_iadecola",
+          "refId": "ref_iadecola_2017",
+          "scope": "Full paper: the neurovascular unit (read beside Huettel's neurovascular coupling chapter)",
+          "weekRange": {
+            "start": 89,
+            "end": 93
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_osborn",
+          "refId": "ref_osborn_2024",
+          "scope": "Opening chapters on systematic structural scan reading",
+          "weekRange": {
+            "start": 89,
+            "end": 93
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_niedermeyer",
+          "refId": "ref_schomer_2017",
+          "scope": "Chapters on neurophysiological basis of EEG, normal adult record, artefacts, quantitative analysis, sleep, and evoked potentials",
+          "weekRange": {
+            "start": 94,
+            "end": 96
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_kryger",
+          "refId": "ref_kryger_2022",
+          "scope": "Sleep physiology and polysomnography chapters",
+          "weekRange": {
+            "start": 94,
+            "end": 96
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_bailey",
+          "refId": "ref_bailey_2005",
+          "scope": "PET physics chapters",
+          "weekRange": {
+            "start": 97,
+            "end": 97
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_benarroch_book",
+          "refId": "ref_benarroch_2014",
+          "scope": "Chapters on autonomic testing and clinical autonomic syndromes",
+          "weekRange": {
+            "start": 98,
+            "end": 100
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_thayer",
+          "refId": "ref_thayer_2009",
+          "scope": "Full paper: neurovisceral integration model",
+          "weekRange": {
+            "start": 98,
+            "end": 100
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_koch",
+          "refId": "ref_koch_2019",
+          "scope": "Full paper: meta-analysis of heart-rate variability in major depression",
+          "weekRange": {
+            "start": 98,
+            "end": 100
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y2q4_marek_reread",
+          "refId": "ref_marek_2022",
+          "scope": "Deliberate reread in the final week of the measurement quarter",
+          "weekRange": {
+            "start": 100,
+            "end": 100
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y2q4_eeg_radiology_shadow",
+          "title": "20 EEG records + 20 brain scans shadow",
+          "description": "Sit with the electroencephalography technician for twenty records and with the radiologist for twenty brain scans, and write a page on each of two of them stating only what the instrument can support."
+        }
+      ]
+    },
+    {
+      "id": "unit_glia_interface",
+      "phaseId": "phase_disease_body",
+      "order": 1,
+      "label": "Quarter 1",
+      "title": "The glia, the blood–brain barrier, and the fluid compartments",
+      "weekRange": {
+        "start": 105,
+        "end": 116
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "neurology",
+        "immunology"
+      ],
+      "auditCompressionIds": [
+        "audit_glia"
+      ],
+      "assignments": [
+        {
+          "id": "assign_y3q1_verkhratsky",
+          "refId": "ref_verkhratsky_2023",
+          "scope": "Read whole: neuroglia, astroglia, microglia, oligodendroglia, and glial pathology",
+          "weekRange": {
+            "start": 105,
+            "end": 108
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_ransohoff",
+          "refId": "ref_ransohoff_2016",
+          "scope": "Full paper: a polarizing question (why microglial polarity binaries fail)",
+          "weekRange": {
+            "start": 105,
+            "end": 108
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_paolicelli",
+          "refId": "ref_paolicelli_2022",
+          "scope": "Full paper: microglia states and nomenclature consensus",
+          "weekRange": {
+            "start": 105,
+            "end": 108
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_escartin",
+          "refId": "ref_escartin_2021",
+          "scope": "Full paper: reactive astrocyte nomenclature, definitions, and future directions",
+          "weekRange": {
+            "start": 105,
+            "end": 108
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_mancuso",
+          "refId": "ref_mancuso_2024",
+          "scope": "Full paper: xenotransplanted human microglia in mouse brain",
+          "weekRange": {
+            "start": 105,
+            "end": 108
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_obermeier",
+          "refId": "ref_obermeier_2013",
+          "scope": "Full paper: development, maintenance and disruption of the blood–brain barrier",
+          "weekRange": {
+            "start": 109,
+            "end": 112
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_sweeney",
+          "refId": "ref_sweeney_2019",
+          "scope": "Full paper: blood–brain barrier from physiology to disease and back",
+          "weekRange": {
+            "start": 109,
+            "end": 112
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_daneman",
+          "refId": "ref_daneman_2015",
+          "scope": "Full paper: the blood–brain barrier",
+          "weekRange": {
+            "start": 109,
+            "end": 112
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_nedergaard",
+          "refId": "ref_nedergaard_2013",
+          "scope": "Full paper: glymphatic system and sleep waste clearance",
+          "weekRange": {
+            "start": 113,
+            "end": 116
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_louveau",
+          "refId": "ref_louveau_2015",
+          "scope": "Full paper: structural and functional features of central nervous system lymphatic vessels",
+          "weekRange": {
+            "start": 113,
+            "end": 116
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_harrison",
+          "refId": "ref_harrison_2020",
+          "scope": "Full paper: parenchymal perivascular space clearance and glymphatic debate",
+          "weekRange": {
+            "start": 113,
+            "end": 116
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_castellani",
+          "refId": "ref_castellani_2023",
+          "scope": "Full paper: neuroinflammation and brain-body interface framing",
+          "weekRange": {
+            "start": 113,
+            "end": 116
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q1_companion_interface",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Part on the interface (read alongside the primary literature)",
+          "weekRange": {
+            "start": 105,
+            "end": 116
+          },
+          "track": "reconnaissance",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y3q1_interface_memo",
+          "title": "Two-page interface memo (no M1/M2, A1/A2, or neuroinflammation)",
+          "description": "Write a two-page memo on 'what the interface is and how it can fail', forbidding the words 'neuroinflammation' as a token, 'M1/M2', and 'A1/A2'."
+        }
+      ]
+    },
+    {
+      "id": "unit_autonomic_systemic",
+      "phaseId": "phase_disease_body",
+      "order": 2,
+      "label": "Quarter 2",
+      "title": "The autonomic nervous system in clinical medicine, and the systemic diseases",
+      "weekRange": {
+        "start": 117,
+        "end": 128
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "general_medicine",
+        "neurology"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y3q2_benarroch_2014",
+          "refId": "ref_benarroch_2014",
+          "scope": "Remaining chapters: clinical autonomic disorders, autonomic failure, orthostatic intolerance, and systemic disease interactions",
+          "weekRange": {
+            "start": 117,
+            "end": 120
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_goldstein",
+          "refId": "ref_goldstein_2006",
+          "scope": "Read whole: adrenaline and the inner world (allostasis and autonomic regulation)",
+          "weekRange": {
+            "start": 117,
+            "end": 120
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_blumenfeld_systemic",
+          "refId": "ref_blumenfeld_2022",
+          "scope": "Chapters and sections covering metabolic, endocrine, electrolyte, and systemic medical causes of neurological and psychiatric dysfunction",
+          "weekRange": {
+            "start": 121,
+            "end": 128
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_dalmau",
+          "refId": "ref_dalmau_2017",
+          "scope": "Full paper: autoimmune encephalitis and paraneoplastic neurological syndromes",
+          "weekRange": {
+            "start": 121,
+            "end": 128
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_graus",
+          "refId": "ref_graus_2016",
+          "scope": "Full paper: clinical approach to diagnosis of autoimmune encephalitis",
+          "weekRange": {
+            "start": 121,
+            "end": 128
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_pollak",
+          "refId": "ref_pollak_2020",
+          "scope": "Full paper: autoimmune psychosis — an international consensus on recognition and management",
+          "weekRange": {
+            "start": 121,
+            "end": 128
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_harrison_med",
+          "refId": "ref_loscalzo_2022",
+          "scope": "Targeted clinical medicine chapters for psychiatric presentations of endocrine, metabolic, renal, hepatic, autoimmune, and nutritional disorders",
+          "weekRange": {
+            "start": 121,
+            "end": 128
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q2_companion_systemic",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Part on output states of the body and systemic medicine",
+          "weekRange": {
+            "start": 117,
+            "end": 128
+          },
+          "track": "reconnaissance",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y3q2_atypical_workup",
+          "title": "Systemic and neurological workup for three atypical patients",
+          "description": "For three patients on your ward with an atypical, late-onset, treatment-resistant, or catatonic presentation, write out the full medical and neurological workup you would order and why."
+        }
+      ]
+    },
+    {
+      "id": "unit_genetics_depth_drugs",
+      "phaseId": "phase_disease_body",
+      "order": 3,
+      "label": "Quarter 3",
+      "title": "Genetics in depth, and pharmacology as perturbation",
+      "weekRange": {
+        "start": 129,
+        "end": 140
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "genetics",
+        "psychopharmacology"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y3q3_strachan_tech",
+          "refId": "ref_strachan_2018",
+          "scope": "Technology chapters skipped in Year 1, plus deep-dive chapters on genomic architecture, structural variants, somatic mosaicism, and clinical translation",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_lee",
+          "refId": "ref_lee_2019",
+          "scope": "Full paper: genomic relationships, novel loci, and pleiotropic mechanisms across eight psychiatric disorders",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_grotzinger",
+          "refId": "ref_grotzinger_2026",
+          "scope": "Full paper: multivariate genomic architecture across psychiatric disorders",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_mullins",
+          "refId": "ref_mullins_2021",
+          "scope": "Full paper: genome-wide association study of more than 40,000 bipolar disorder cases",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_als",
+          "refId": "ref_als_2023",
+          "scope": "Full paper: translating polygenic risk scores for clinical stratification in psychiatry",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_momen",
+          "refId": "ref_momen_2020",
+          "scope": "Full paper: association of mental disorders with subsequent medical conditions",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_tian",
+          "refId": "ref_tian_2023",
+          "scope": "Full paper: brain-body cross-talk and cardiometabolic risk in psychiatric disorders",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_oh",
+          "refId": "ref_oh_2023",
+          "scope": "Full paper: organ-specific ageing clocks and disease trajectories",
+          "weekRange": {
+            "start": 129,
+            "end": 134
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_nestler_p3",
+          "refId": "ref_nestler_2020",
+          "scope": "Part 3: neurobiology of major psychiatric disorders and treatment mechanisms",
+          "weekRange": {
+            "start": 135,
+            "end": 140
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_hyman_1996",
+          "refId": "ref_hyman_1996",
+          "scope": "Full paper: chronic adaptations to psychotropic drugs (homeostatic opposition)",
+          "weekRange": {
+            "start": 135,
+            "end": 140
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_lewis",
+          "refId": "ref_lewis_2021",
+          "scope": "Full paper: withdrawal and relapse following antidepressant discontinuation",
+          "weekRange": {
+            "start": 135,
+            "end": 140
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q3_companion_drugs",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Part on treatment as perturbation",
+          "weekRange": {
+            "start": 135,
+            "end": 140
+          },
+          "track": "reconnaissance",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y3q3_perturbation_note",
+          "title": "Perturbation note on a patient who stopped or changed medication",
+          "description": "Take one patient whose medication was stopped or changed and write a page describing the perturbation in the system, what adapted, and what the return of symptoms means."
+        }
+      ]
+    },
+    {
+      "id": "unit_neurodegeneration_fifth_decade",
+      "phaseId": "phase_disease_body",
+      "order": 4,
+      "label": "Quarter 4",
+      "title": "Neurodegeneration, ageing, and the fifth-decade rule",
+      "weekRange": {
+        "start": 141,
+        "end": 152
+      },
+      "nonSkippable": false,
+      "rotationOverrideTags": [
+        "geriatric_psychiatry",
+        "neurology"
+      ],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y3q4_jack_2024",
+          "refId": "ref_jack_2024",
+          "scope": "Full paper: revised criteria for diagnosis and staging of Alzheimer's disease",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_braak",
+          "refId": "ref_braak_1991",
+          "scope": "Full paper: neuropathological staging of Alzheimer-related changes",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_postuma",
+          "refId": "ref_postuma_2015",
+          "scope": "Full paper: MDS clinical diagnostic criteria for Parkinson's disease and prodromal stages",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_rascovsky",
+          "refId": "ref_rascovsky_2011",
+          "scope": "Full paper: sensitivity of revised diagnostic criteria for behavioural variant frontotemporal dementia",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_ducharme",
+          "refId": "ref_ducharme_2020",
+          "scope": "Full paper: when to suspect frontotemporal dementia and differential diagnosis from psychiatric disorders",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_ismail",
+          "refId": "ref_ismail_2016",
+          "scope": "Full paper: mild behavioural impairment as a pre-dementia syndrome",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_santamaria",
+          "refId": "ref_santamaria_garcia_2025",
+          "scope": "Full paper: transdiagnostic and neurodegenerative brain-behaviour framing",
+          "weekRange": {
+            "start": 141,
+            "end": 146
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_lodato",
+          "refId": "ref_lodato_2018",
+          "scope": "Full paper: somatic mutation in single human neurons across lifespan and neurodegeneration",
+          "weekRange": {
+            "start": 147,
+            "end": 152
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_horvath",
+          "refId": "ref_horvath_2013",
+          "scope": "Full paper: DNA methylation age of human tissues and cell types",
+          "weekRange": {
+            "start": 147,
+            "end": 152
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_barnat",
+          "refId": "ref_barnat_2020",
+          "scope": "Full paper: Huntington's disease altered human neurodevelopment",
+          "weekRange": {
+            "start": 147,
+            "end": 152
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y3q4_companion_degen",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Part on neurodegeneration and the fifth-decade rule",
+          "weekRange": {
+            "start": 141,
+            "end": 152
+          },
+          "track": "reconnaissance",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y3q4_fifth_decade_audit",
+          "title": "Audit of ten patients aged 45–65 with new or changed symptoms",
+          "description": "Take ten patients between forty-five and sixty-five who have come with a new or changed psychiatric symptom over the past two years, and write a paragraph on each asking what the fifth-decade rule would make you do that the diagnosis did not."
+        }
+      ]
+    },
+    {
+      "id": "unit_multiaxial_code",
+      "phaseId": "phase_code_clinic",
+      "order": 1,
+      "label": "Quarter 1",
+      "title": "The multiaxial cerebrospinal code",
+      "weekRange": {
+        "start": 157,
+        "end": 168
+      },
+      "nonSkippable": true,
+      "rotationOverrideTags": [],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y4q1_companion_code",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Part on the multiaxial cerebrospinal code (read alongside Chapter 6 of this handbook)",
+          "weekRange": {
+            "start": 157,
+            "end": 168
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y4q1_ten_codes",
+          "title": "Ten complete multiaxial codes from real ward/OPD cases",
+          "description": "Code ten real patients from your own practice in the multiaxial code, putting each through the three rules of discipline (not-assessed/deferred vs. blank/normal; peripheral vs. central; actual evidence tier vs. aspirational tier) and leaving every field you do not have evidence for unpopulated."
+        }
+      ]
+    },
+    {
+      "id": "unit_outputs_treatment",
+      "phaseId": "phase_code_clinic",
+      "order": 2,
+      "label": "Quarter 2",
+      "title": "The output families, and treatment as perturbation",
+      "weekRange": {
+        "start": 169,
+        "end": 180
+      },
+      "nonSkippable": true,
+      "rotationOverrideTags": [],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y4q2_companion_outputs",
+          "refId": "ref_companion_textbook",
+          "scope": "Companion textbook Parts on output families and treatment as perturbation",
+          "weekRange": {
+            "start": 169,
+            "end": 180
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y4q2_five_output_codes",
+          "title": "Five coded cases across distinct output families and perturbations",
+          "description": "Take five patients with different predominant output families, write their code, write what you expect a given perturbation to do to each axis, and review the result at one month."
+        }
+      ]
+    },
+    {
+      "id": "unit_consolidation_cases",
+      "phaseId": "phase_code_clinic",
+      "order": 3,
+      "label": "Quarter 3",
+      "title": "Consolidation: clinical work in the code",
+      "weekRange": {
+        "start": 181,
+        "end": 192
+      },
+      "nonSkippable": true,
+      "rotationOverrideTags": [],
+      "auditCompressionIds": [],
+      "assignments": [
+        {
+          "id": "assign_y4q3_kandel_reread",
+          "refId": "ref_kandel_2021",
+          "scope": "Selective reread of key chapters in light of four years of clinical and systems integration",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_blumenfeld_reread",
+          "refId": "ref_blumenfeld_2022",
+          "scope": "Selective reread of key localisation and systemic chapters",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_nestler_reread",
+          "refId": "ref_nestler_2020",
+          "scope": "Selective reread of disorder and perturbation chapters",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_boyle_reread",
+          "refId": "ref_boyle_2017",
+          "scope": "Deliberate reread: omnigenic model of complex traits",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_iadecola_reread",
+          "refId": "ref_iadecola_2017",
+          "scope": "Deliberate reread: the neurovascular unit",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_marek_reread_y4",
+          "refId": "ref_marek_2022",
+          "scope": "Deliberate reread: reproducibility and sample-size realities",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        },
+        {
+          "id": "assign_y4q3_caspi_reread",
+          "refId": "ref_caspi_2018",
+          "scope": "Deliberate reread: the p factor and transdiagnostic psychopathology",
+          "weekRange": {
+            "start": 181,
+            "end": 192
+          },
+          "track": "core",
+          "alternativeGroupId": null
+        }
+      ],
+      "practiceTasks": [
+        {
+          "id": "task_y4q3_thirty_min_code_drill",
+          "title": "Timed 30-minute multiaxial code & defence drill",
+          "description": "Write a full multiaxial code for a new patient in thirty minutes from the first encounter, and defend every field and every uncertainty tag before a colleague."
+        }
+      ]
+    },
+    {
+      "id": "unit_capstone_synthesis",
+      "phaseId": "phase_code_clinic",
+      "order": 4,
+      "label": "Quarter 4 & Capstone",
+      "title": "Synthesis and the fourth-year capstone",
+      "weekRange": {
+        "start": 193,
+        "end": 204
+      },
+      "nonSkippable": true,
+      "rotationOverrideTags": [],
+      "auditCompressionIds": [],
+      "assignments": [],
+      "practiceTasks": [
+        {
+          "id": "task_y4q4_capstone_case_series",
+          "title": "Capstone: 12-case longitudinal multiaxial series + 3,000-word synthesis essay",
+          "description": "During weeks 193–196, reread your Year 1 prerequisite audit alongside your Year 4 answers. During weeks 197–204 (capstone), assemble a series of twelve coded cases from your own practice followed over at least six months, with the code at entry, the measurements obtained, the perturbations tried, and the code at six months—accompanied by a three-thousand-word essay on what this four-year reading plan changed in how you see the patient in front of you."
+        }
+      ]
+    }
+  ]
+}

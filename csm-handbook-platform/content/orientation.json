@@ -1,0 +1,281 @@
+{
+  "tenets": [
+    {
+      "id": "tenet_1",
+      "order": 1,
+      "title": "Symptoms are outputs, not diseases",
+      "plainStatement": "Hallucinations, panic surges, anhedonia, compulsions, tremor, headache, and sleep changes are things the brain–body system does. The disease is the state of cells, connections, and regulatory loops producing the output.",
+      "confidenceLabel": "High confidence as an epistemic position",
+      "epistemicTag": "established_epistemic",
+      "confidenceReason": "Supported by the reification literature, philosophical analysis of psychiatric disorder kinds, the general factor of psychopathology, cross-disorder genetics, and the parallel conclusion reached by RDoC.",
+      "carriedContradiction": null,
+      "supportingRefIds": [
+        "ref_hyman_2010",
+        "ref_kendler_2016",
+        "ref_caspi_2018",
+        "ref_lee_2019",
+        "ref_grotzinger_2026",
+        "ref_insel_2010",
+        "ref_insel_2015"
+      ]
+    },
+    {
+      "id": "tenet_2",
+      "order": 2,
+      "title": "The diseases begin before birth and end at death",
+      "plainStatement": "Processes behind psychiatric and neurological outputs start in utero and run the full lifespan—looking neurodevelopmental early, neurodegenerative late, and mostly unmeasured in the middle.",
+      "confidenceLabel": "High confidence for neurodevelopmental origin; medium confidence for single continuous process",
+      "epistemicTag": "carried_contradiction",
+      "confidenceReason": "Strong genomic, epidemiological (peak onset in adolescence), and lifespan brain-chart support for neurodevelopmental continuity, plus emerging fetal/developmental evidence in Huntington's and sporadic Alzheimer's disease.",
+      "carriedContradiction": "Ageing brings processes with no developmental signature—somatic mutation accumulating in single neurons (Lodato et al., 2018) and epigenetic drift measured by methylation clocks (Horvath, 2013)—which must be treated as a second interacting engine rather than smoothed into one.",
+      "supportingRefIds": [
+        "ref_weinberger_1987",
+        "ref_murray_1987",
+        "ref_owen_2017",
+        "ref_solmi_2022",
+        "ref_bethlehem_2022",
+        "ref_barnat_2020",
+        "ref_arendt_2017",
+        "ref_cheron_2026",
+        "ref_lodato_2018",
+        "ref_horvath_2013"
+      ]
+    },
+    {
+      "id": "tenet_3",
+      "order": 3,
+      "title": "The diseases are genetic and systemic, and there are more of them than there are names",
+      "plainStatement": "Every process has a genetic architecture (monogenic, polygenic, or somatic/mosaic) that produces both brain outputs and noncommunicable disease in the body, in effectively unbounded individual configurations.",
+      "confidenceLabel": "Medium–high confidence for shared brain–body substrate; low–medium confidence that the brain is the privileged origin",
+      "epistemicTag": "SPECULATIVE",
+      "confidenceReason": "Omnigenic risk architecture, rare/common convergence, mutation–selection persistence, and cross-organ morbidity/accelerated ageing are established; causal direction between brain and body remains unsettled.",
+      "competingModels": [
+        "Brain as regulatory apex from which body disease follows (working hypothesis, marked [SPECULATIVE] in universal form).",
+        "Shared pleiotropic genetic substrate across brain and body with no privileged organ.",
+        "Bidirectional allostatic loop in which either brain or body can initiate the cycle."
+      ],
+      "carriedContradiction": null,
+      "supportingRefIds": [
+        "ref_boyle_2017",
+        "ref_sullivan_2019",
+        "ref_trubetskoy_2022",
+        "ref_mullins_2021",
+        "ref_als_2023",
+        "ref_singh_2022",
+        "ref_keller_2018",
+        "ref_momen_2020",
+        "ref_tian_2023",
+        "ref_oh_2023"
+      ]
+    },
+    {
+      "id": "tenet_4",
+      "order": 4,
+      "title": "Severity is a lifespan coordinate, lettered A to H",
+      "plainStatement": "The natural severity scale is the age at which a configuration becomes incompatible with life: A (in utero/first decade), B (second decade), C (young adulthood), D–F (adult psychiatry and neurology), and G–H (fifth/sixth decade onward, ending in neurodegeneration).",
+      "confidenceLabel": "Medium confidence for the continuum; letter boundaries are a heuristic construct",
+      "epistemicTag": "HEURISTIC-CONSTRUCT",
+      "confidenceReason": "Same genes act across the penetrance spectrum from lethal early syndromes to adult risk, and lifespan structural trajectories are continuous; the letter boundaries are conventions and age-of-onset assignment remains provisional until trajectory evidence arrives.",
+      "carriedContradiction": null,
+      "supportingRefIds": [
+        "ref_singh_2022",
+        "ref_owen_2017",
+        "ref_bethlehem_2022"
+      ]
+    },
+    {
+      "id": "tenet_5",
+      "order": 5,
+      "title": "New or changed symptoms after forty-five are the degenerative phase until proven otherwise",
+      "plainStatement": "Any patient who develops new psychiatric symptoms, or whose existing symptoms change character, between the fifth and seventh decades is manifesting the neurodegenerative phase of a lifelong process until workup says otherwise.",
+      "confidenceLabel": "High confidence as a clinical workup default; medium confidence as a universal biological statement",
+      "epistemicTag": "normative_clinical_default",
+      "confidenceReason": "Applying this default catches treatable and prognostically important disease (late-life depression, mild behavioural impairment, very-late-onset psychosis, bvFTD, multiple proteinopathies). Normatively defaults Sev to G or H and opens X with a neurodegenerative-prodrome flag.",
+      "carriedContradiction": null,
+      "supportingRefIds": [
+        "ref_ownby_2006",
+        "ref_ismail_2016",
+        "ref_korner_2009",
+        "ref_stafford_2023",
+        "ref_ducharme_2020",
+        "ref_santamaria_garcia_2025",
+        "ref_robinson_2018",
+        "ref_karanth_2020"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "domain_network",
+      "order": 1,
+      "name": "The network domain",
+      "description": "How large-scale brain networks and underlying microcircuits produce cognition, salience, control, and sensation, and how they destabilise."
+    },
+    {
+      "id": "domain_oscillatory",
+      "order": 2,
+      "name": "The oscillatory domain",
+      "description": "How the timing of neural populations, from gamma synchrony to the aperiodic background, indexes excitation–inhibition balance."
+    },
+    {
+      "id": "domain_autonomic",
+      "order": 3,
+      "name": "The central autonomic domain",
+      "description": "How cortical, hypothalamic, and brainstem nodes control the body and how their set-point drifts."
+    },
+    {
+      "id": "domain_interface",
+      "order": 4,
+      "name": "The glial–vascular–barrier–fluid domain (the interface)",
+      "description": "How microglia, astrocytes, pericytes, endothelium, and fluid compartments regulate brain tissue ecology."
+    },
+    {
+      "id": "domain_immune",
+      "order": 5,
+      "name": "The immune domain",
+      "description": "How innate and adaptive immunity, in the brain and body, read the state of the organism and act on it."
+    },
+    {
+      "id": "domain_developmental",
+      "order": 6,
+      "name": "The developmental domain",
+      "description": "How neural architecture was built, how robustly it was built, and how it ages."
+    }
+  ],
+  "pathologyGates": [
+    {
+      "id": "gate_dysfunction",
+      "order": 1,
+      "name": "Measurable mechanistic dysfunction",
+      "description": "A biological difference must demonstrate measurable dysfunction rather than benign variation."
+    },
+    {
+      "id": "gate_harm",
+      "order": 2,
+      "name": "Harm or impairment",
+      "description": "The state must produce concrete harm or functional impairment."
+    },
+    {
+      "id": "gate_disproportionate",
+      "order": 3,
+      "name": "Response disproportionate to context",
+      "description": "The response must be disproportionate to its environmental or situational context."
+    }
+  ],
+  "firstThirtyDays": [
+    {
+      "id": "day_1_2",
+      "window": "Days 1–2",
+      "action": "Sit the Chapter 2 prerequisite audit in writing from memory and seal it."
+    },
+    {
+      "id": "day_3",
+      "window": "Day 3",
+      "action": "Set up tools (reference manager, single searchable notebook, vocabulary spaced-repetition deck, database accounts) and complete the 1-hour tutorial of the population variant database."
+    },
+    {
+      "id": "day_4",
+      "window": "Day 4 (and Week 1 evenings)",
+      "action": "Open the companion textbook for reconnaissance: read Chapter 1 (split in brain medicine) on Day 4, then Chapters 2 and 3 on Week 1 evenings."
+    },
+    {
+      "id": "day_5_onward",
+      "window": "Day 5 onward",
+      "action": "Begin the plan proper: Alberts on proteins, 1 hour a day, ending every hour with a closed-book retrieval paragraph."
+    },
+    {
+      "id": "week_2",
+      "window": "Week 2",
+      "action": "Write your first patient-in-state page on any ward patient (no diagnostic labels) and keep it."
+    },
+    {
+      "id": "week_3",
+      "window": "Week 3",
+      "action": "Read your first primary paper by the three-pass method (suggested: Boyle et al., 2017 omnigenic paper) and write the 100-word note."
+    },
+    {
+      "id": "week_4",
+      "window": "Week 4",
+      "action": "Write your first weekly essay connecting what you read to a patient you saw."
+    },
+    {
+      "id": "month_1_tally",
+      "window": "End of Month 1",
+      "action": "Expected tally: 3 chapters of Alberts, Part I of Kandel, ~24 retrieval paragraphs, 2 patient pages, 1 paper note, and 1 essay."
+    }
+  ],
+  "workedCase": {
+    "id": "case_schoolteacher_52m",
+    "sourceChapter": "Chapter 3.10",
+    "patientSummary": "Composite 52-year-old male schoolteacher with 14 months of slowing, apathy, poor planning, fragmented sleep, 9-year hypertension, 6-year type 2 diabetes, orthostatic dizziness, maternal dementia in her 70s, two bedside set-shifting errors, and no response to two antidepressants.",
+    "year1Narrative": "At Year 1 Month 3, the clinician records outputs and loads without a diagnostic label and lists next measurements: sleep study for apnoea, lying-and-standing blood pressure, ECG with 5-minute HRV, broad medical screen, and degenerative-phase workup (fifth-decade rule) rather than a third antidepressant—honestly concluding that they do not yet know what the measurements mean.",
+    "year4CodeString": "SEX:M/T:2030-01-14 | CSM.v1.1 | D0 | L:Lm2,Ls2,Lv2 | G:deferred(no-instrument) | N:Nn:Nc2;No:not-assessed;N-EI:not-assessed | A:Al2(orthostatic-drop,HRV-low,supine-5min) | S:S1:p | P:Pdep2,Pbeh1 | X:Xneurodegen-prodrome-suspicion,XOSA-not-excluded | GEN:not-assessed | Sev:H(provisional) | Ag1/Dg-c | C-Tier1",
+    "tokenBreakdown": [
+      {
+        "token": "SEX:M/T:2030-01-14 | CSM.v1.1",
+        "fieldId": "block_header",
+        "meaning": "Encounter header: biological sex, date, and codebook version CSM.v1.1."
+      },
+      {
+        "token": "D0",
+        "fieldId": "field_D",
+        "meaning": "Assessed-and-negative developmental burden after examining for minor physical anomalies and scoring developmental history (not left blank)."
+      },
+      {
+        "token": "L:Lm2,Ls2,Lv2",
+        "fieldId": "field_L",
+        "meaning": "Moderate active metabolic, sleep, and vascular loads (diabetes, night waking, hypertension) on the four-component load scale."
+      },
+      {
+        "token": "G:deferred(no-instrument)",
+        "fieldId": "field_G",
+        "meaning": "Interface deferred with explicit reason because no district-hospital instrument sees glial state, barrier, coupling, or clearance; never written G0 without testing."
+      },
+      {
+        "token": "N:Nn:Nc2;No:not-assessed;N-EI:not-assessed",
+        "fieldId": "field_N",
+        "meaning": "Moderate construct-level control-network instability inferred at bedside from executive slowing; oscillatory and E/I blocks explicitly marked not-assessed (no EEG)."
+      },
+      {
+        "token": "A:Al2(orthostatic-drop,HRV-low,supine-5min)",
+        "fieldId": "field_A",
+        "meaning": "Moderate low-flexibility autonomic regime anchored on documented orthostatic drop and 5-minute supine HRV recording."
+      },
+      {
+        "token": "S:S1:p",
+        "fieldId": "field_S",
+        "meaning": "First destabilisation with a progressive course across three years of slow decline without episode boundaries."
+      },
+      {
+        "token": "P:Pdep2,Pbeh1",
+        "fieldId": "field_P",
+        "meaning": "Current visible outputs: moderate depression-spectrum with mild behavioural-dysexecutive features."
+      },
+      {
+        "token": "X:Xneurodegen-prodrome-suspicion,XOSA-not-excluded",
+        "fieldId": "field_X",
+        "meaning": "Neurodegenerative-prodrome suspicion opened via fifth-decade rule; obstructive sleep apnoea carried as not-excluded pending sleep study."
+      },
+      {
+        "token": "GEN:not-assessed",
+        "fieldId": "field_GEN",
+        "meaning": "Explicitly marked not-assessed rather than none because no genetic test was performed."
+      },
+      {
+        "token": "Sev:H(provisional)",
+        "fieldId": "field_Sev",
+        "meaning": "Lifespan severity defaulted to H by age at onset and the fifth-decade rule; marked provisional until trajectory evidence arrives."
+      },
+      {
+        "token": "Ag1/Dg-c",
+        "fieldId": "block_suffix",
+        "meaning": "Suffix block recording reserve reduction with a cognitive-memory sub-pattern."
+      },
+      {
+        "token": "C-Tier1",
+        "fieldId": "field_C_Tier",
+        "meaning": "Evidence overlay capped at Tier 1 because only a broad medical screen, orthostatic vitals, ECG, and 5-minute HRV anchor the code."
+      }
+    ]
+  }
+}

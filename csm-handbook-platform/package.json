@@ -1,0 +1,10 @@
+{
+  "name": "csm-handbook-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Content schema and integrity validator for the Cerebrospinal Medicine postgraduate handbook platform.",
+  "scripts": {
+    "validate": "node schema/validate.mjs"
+  }
+}

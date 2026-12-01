@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "term_m1_m2",
+      "prohibitedPatterns": [
+        "M1/M2",
+        "M1 microglia",
+        "M2 microglia",
+        "M1/M2 binary"
+      ],
+      "reason": "Microglial polarity binaries do not exist in single-cell transcriptomes and are forbidden in any field of a code.",
+      "approvedReplacement": "State-programme language (homeostatic, disease-associated, interferon-responsive, lipid-rich, antigen-presenting) defined by explicit markers.",
+      "supportingRefIds": [
+        "ref_ransohoff_2016",
+        "ref_paolicelli_2022"
+      ],
+      "exemptContextNote": "Allowed only when explicitly teaching the reader to retire or translate the old label."
+    },
+    {
+      "id": "term_a1_a2",
+      "prohibitedPatterns": [
+        "A1/A2",
+        "A1 astrocyte",
+        "A2 astrocyte"
+      ],
+      "reason": "Reactive astrocyte binaries have been formally retired by field consensus and are forbidden in the codebook.",
+      "approvedReplacement": "Reactive astrocyte state-programme descriptions anchored to specific molecular and functional markers.",
+      "supportingRefIds": [
+        "ref_escartin_2021"
+      ],
+      "exemptContextNote": "Allowed only when explicitly teaching the reader to retire the binary."
+    },
+    {
+      "id": "term_activated_microglia",
+      "prohibitedPatterns": [
+        "activated microglia"
+      ],
+      "reason": "Uncalibrated umbrella label that obscures which specific transcriptomic or functional programme is present.",
+      "approvedReplacement": "Name the specific microglial state programme and its defining markers.",
+      "supportingRefIds": [
+        "ref_paolicelli_2022",
+        "ref_mancuso_2024"
+      ],
+      "exemptContextNote": "Allowed only when quoting the phrase to prohibit it."
+    },
+    {
+      "id": "term_neuroinflammation_token",
+      "prohibitedPatterns": [
+        "neuroinflammation"
+      ],
+      "reason": "Prohibited as a standalone coding token; conflates peripheral inflammatory load with central glial, barrier, vascular, or clearance states.",
+      "approvedReplacement": "Record peripheral inflammatory markers in the Load vector (L) and central tissue-ecology states in the Interface field (G) with explicit measurement status.",
+      "supportingRefIds": [
+        "ref_castellani_2023"
+      ],
+      "exemptContextNote": "Allowed only when explicitly warning against its use as a standalone token."
+    },
+    {
+      "id": "term_discontinuation_syndrome",
+      "prohibitedPatterns": [
+        "discontinuation syndrome"
+      ],
+      "reason": "Framework treats symptom return after stopping disease-modifying psychotropic agents as disease re-emergence on withdrawal, not a novel drug-induced syndrome.",
+      "approvedReplacement": "Disease re-emergence on withdrawal of a disease-modifying agent.",
+      "supportingRefIds": [
+        "ref_lewis_2021"
+      ],
+      "exemptContextNote": "Allowed only when naming the misnomer in order to critique or prohibit it."
+    }
+  ],
+  "retiredFrameworkNames": []
+}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Cerebrospinal Medicine — Postgraduate Handbook Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <p class="eyebrow" id="handbook-eyebrow">Postgraduate Curriculum &amp; Clinical Coding Platform</p>
+        <h1 id="handbook-title">Learning Cerebrospinal Medicine</h1>
+        <p class="subtitle" id="handbook-subtitle">Loading handbook metadata…</p>
+      </div>
+      <div class="meta-badges" id="version-badges" aria-label="Version and pace metadata"></div>
+    </div>
+
+    <nav class="primary-nav" aria-label="Handbook sections">
+      <button type="button" class="nav-btn is-active" data-view="orientation">Orientation &amp; Tenets</button>
+      <button type="button" class="nav-btn" data-view="curriculum">4-Year Curriculum</button>
+      <button type="button" class="nav-btn" data-view="code-explorer">Multiaxial Code (CSM.v1.1)</button>
+      <button type="button" class="nav-btn" data-view="prerequisite-audit">Prerequisite Self-Audit</button>
+      <button type="button" class="nav-btn" data-view="references">Reference Library</button>
+      <button type="button" class="nav-btn" data-view="figures">Planned Figures (H.1–H.6)</button>
+    </nav>
+  </header>
+
+  <div class="progress-ribbon" role="region" aria-label="Learner progress and backup controls">
+    <div class="progress-ribbon-inner">
+      <div class="progress-summary">
+        <span class="progress-label">Completed Core Assignments:</span>
+        <strong id="progress-readout">0 / 0</strong>
+        <span class="progress-divider" aria-hidden="true">•</span>
+        <span class="progress-label">Completed Practice Tasks:</span>
+        <strong id="task-readout">0 / 0</strong>
+      </div>
+      <div class="progress-controls">
+        <label class="inline-control">
+          <span>Pace Track:</span>
+          <select id="pace-select" aria-label="Study pace track">
+            <option value="all">All Readings (1h–2h/day)</option>
+            <option value="one_hour_core">1h/day Core (excludes 2h optional)</option>
+          </select>
+        </label>
+        <button type="button" class="btn btn-secondary" id="export-progress-btn">Export Progress JSON</button>
+        <button type="button" class="btn btn-secondary" id="import-progress-trigger">Import Progress</button>
+        <input type="file" id="import-progress-file" accept="application/json" hidden />
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-container">
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <section id="view-orientation" class="view-section is-visible" aria-labelledby="heading-orientation">
+      <div class="section-head">
+        <h2 id="heading-orientation">Orientation, Five Tenets, and Worked Case</h2>
+        <p class="section-lead">Core epistemic commitments, uncertainty tags, six biological domains, three pathology gates, first 30 days, and the Year 1 vs. Year 4 clinical code comparison.</p>
+      </div>
+
+      <div class="filter-bar" aria-label="Filter tenets by epistemic tag">
+        <span class="filter-label">Filter Tenets:</span>
+        <button type="button" class="chip-btn is-active" data-tenet-filter="all">All (5)</button>
+        <button type="button" class="chip-btn" data-tenet-filter="SPECULATIVE">[SPECULATIVE]</button>
+        <button type="button" class="chip-btn" data-tenet-filter="HEURISTIC-CONSTRUCT">[HEURISTIC-CONSTRUCT]</button>
+        <button type="button" class="chip-btn" data-tenet-filter="carried_contradiction">Carried Contradiction</button>
+      </div>
+
+      <div id="tenets-grid" class="card-grid two-col"></div>
+
+      <div class="split-panel">
+        <div class="panel-card">
+          <h3>Six Biological Domains</h3>
+          <ul id="domains-list" class="structured-list"></ul>
+        </div>
+        <div class="panel-card">
+          <h3>Three Pathology Gates</h3>
+          <ol id="gates-list" class="ordered-list"></ol>
+          <h3 class="mt-med">First 30 Days</h3>
+          <ul id="thirty-days-list" class="structured-list"></ul>
+        </div>
+      </div>
+
+      <div id="worked-case-card" class="panel-card mt-large"></div>
+    </section>
+
+    <section id="view-curriculum" class="view-section" aria-labelledby="heading-curriculum">
+      <div class="section-head">
+        <h2 id="heading-curriculum">Four-Year Reading &amp; Clinical Practice Plan</h2>
+        <p class="section-lead">Four phases and sixteen quarters (204 weeks total). A clinical rotation outranks the calendar, and choose-one alternative groups count as complete once one option is checked.</p>
+      </div>
+
+      <div id="phase-tabs" class="phase-tabs" role="tablist" aria-label="Curriculum years"></div>
+      <div id="phase-overview" class="phase-banner"></div>
+      <div id="units-container" class="units-stack"></div>
+    </section>
+
+    <section id="view-code-explorer" class="view-section" aria-labelledby="heading-code">
+      <div class="section-head">
+        <h2 id="heading-code">Multiaxial Cerebrospinal Code Explorer</h2>
+        <p class="section-lead">Inspect each field's plain definition, characteristic coding errors, equipping curriculum units, and cross-field dependencies without confusing unmeasured axes with normal findings.</p>
+      </div>
+
+      <div id="discipline-rules-box" class="panel-card highlight-card"></div>
+      <div id="code-fields-grid" class="card-grid two-col mt-med"></div>
+      <div id="interactions-box" class="panel-card mt-large"></div>
+    </section>
+
+    <section id="view-prerequisite-audit" class="view-section" aria-labelledby="heading-audit">
+      <div class="section-head">
+        <h2 id="heading-audit">Chapter 2.2 Prerequisite Audit (14 Questions)</h2>
+        <p class="section-lead">Answer in one paragraph each from memory without looking anything up. Mark items where you can compress a Year 1 block to a minimum of one week versus items requiring full study.</p>
+      </div>
+
+      <div id="audit-instructions" class="panel-card"></div>
+      <div id="audit-items-list" class="audit-stack mt-med"></div>
+    </section>
+
+    <section id="view-references" class="view-section" aria-labelledby="heading-refs">
+      <div class="section-head">
+        <h2 id="heading-refs">Master Reference Library</h2>
+        <p class="section-lead">Search across all extracted books, journal articles, and companion entries by author, title, journal/publisher, or year.</p>
+      </div>
+
+      <div class="search-toolbar">
+        <input type="search" id="ref-search-input" class="search-input" placeholder="Search author, title, venue, or year (e.g., Boyle, glia, 2023)…" aria-label="Search references" />
+        <select id="ref-type-select" class="select-input" aria-label="Filter by source type">
+          <option value="all">All Types</option>
+          <option value="journal_article">Journal Articles</option>
+          <option value="book">Books</option>
+          <option value="edited_book">Edited Books</option>
+          <option value="companion_textbook">Companion Textbook</option>
+        </select>
+        <span id="ref-count-readout" class="count-badge"></span>
+      </div>
+
+      <div id="references-list" class="refs-stack mt-med"></div>
+    </section>
+
+    <section id="view-figures" class="view-section" aria-labelledby="heading-figs">
+      <div class="section-head">
+        <h2 id="heading-figs">Planned Figures &amp; Diagrams (H.1–H.6)</h2>
+        <p class="section-lead">Complete visual specifications and captions ready for illustration or diagram generation.</p>
+      </div>
+
+      <div id="figures-grid" class="card-grid two-col"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Learning Cerebrospinal Medicine</strong> — Open-access postgraduate reading &amp; clinical coding platform. Progress is stored locally in your browser.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

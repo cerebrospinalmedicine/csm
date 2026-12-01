@@ -1,0 +1,309 @@
+{
+  "codebookVersion": "CSM.v1.1",
+  "sourceChapter": "Chapter 6",
+  "threeDisciplineRules": [
+    "An axis that was not measured is written as not-assessed or deferred and never left blank or written as normal.",
+    "A value from a peripheral compartment can never populate a central field at the tier of the assay that produced it.",
+    "The evidence tier of the code is the tier of the evidence that actually anchors it, never the tier the institution aspires to."
+  ],
+  "auxiliaryBlocks": [
+    {
+      "id": "block_header",
+      "role": "header",
+      "description": "Encounter metadata prefix (e.g., SEX, encounter date T, and codebook release version such as CSM.v1.1)."
+    },
+    {
+      "id": "block_suffix",
+      "role": "suffix",
+      "description": "Reserve and sub-pattern suffix tokens appended before C-Tier (e.g., Ag1/Dg-c)."
+    }
+  ],
+  "fields": [
+    {
+      "id": "field_D",
+      "code": "D",
+      "role": "core_axis",
+      "order": 1,
+      "name": "Developmental burden",
+      "plainDefinition": "How robustly the nervous system was built, anchored on minor physical anomalies, soft signs, and developmental load history; an architecture estimate, not a diagnosis.",
+      "equippingUnitIds": [
+        "unit_synapse_anatomy_pharm",
+        "unit_development_evolution",
+        "unit_multiaxial_code"
+      ],
+      "equippingSummary": "Year 1 Q2 (examination; Blumenfeld); Year 2 Q3 (Sanes; Rakic; Bethlehem); Year 4 Q2 (bedside examination chapter).",
+      "dependsOnFieldIds": [
+        "field_Sev",
+        "field_P"
+      ],
+      "dependencyNote": "Interacts with Sev (both are substrate, but D is the estimate now and Sev is the lifespan coordinate) and with P (phenotype lives in P).",
+      "characteristicErrors": [
+        "Inflating D because the patient is complex",
+        "Reading D as autism"
+      ]
+    },
+    {
+      "id": "field_L",
+      "code": "L",
+      "role": "core_axis",
+      "order": 2,
+      "name": "Load vector",
+      "plainDefinition": "Which biological loads are active now—sleep, autonomic, pain, inflammatory, metabolic, toxic, vascular, reward, negative-affect, cognitive, mechanobiological—and how intensely, on a four-component scale of magnitude, duration, recurrence, and recovery failure.",
+      "equippingUnitIds": [
+        "unit_cell_energy",
+        "unit_genome_immune",
+        "unit_body_stats",
+        "unit_autonomic_systemic"
+      ],
+      "equippingSummary": "Year 1 Q1 (metabolism; mitochondrial allostatic load); Year 1 Q3 (immunology); Year 1 Q4 (body physiology; allostasis); Year 3 Q2 (internal medicine).",
+      "dependsOnFieldIds": [
+        "field_G",
+        "field_A",
+        "field_S"
+      ],
+      "dependencyNote": "Feeds G (a peripheral inflammatory marker belongs here, not in G), A (autonomic load), and S (recovery failure).",
+      "characteristicErrors": [
+        "Coding a life event directly instead of the physiology it drives",
+        "Coding every historical exposure instead of current load"
+      ]
+    },
+    {
+      "id": "field_G",
+      "code": "G",
+      "role": "core_axis",
+      "order": 3,
+      "name": "The interface",
+      "plainDefinition": "Glial state programmes, neurovascular coupling, barrier integrity, and fluid clearance, on two tracks: suspicion and evidenced.",
+      "equippingUnitIds": [
+        "unit_genome_immune",
+        "unit_measurement_physics",
+        "unit_glia_interface"
+      ],
+      "equippingSummary": "Year 1 Q3 (immunology); Year 2 Q4 (fMRI as a vascular signal; PET physics); Year 3 Q1 (Verkhratsky and Butt; the Ransohoff vocabulary; the interface literature).",
+      "dependsOnFieldIds": [
+        "field_L"
+      ],
+      "dependencyNote": "Depends on measurement physics (Year 2 Q4) for its evidenced track and on L for its boundary.",
+      "characteristicErrors": [
+        "Coding G2 from a raised C-reactive protein",
+        "Using M1/M2 binaries",
+        "Writing \"neuroinflammation\" as a standalone token"
+      ]
+    },
+    {
+      "id": "field_N",
+      "code": "N",
+      "role": "core_axis",
+      "order": 4,
+      "name": "Network and oscillatory",
+      "plainDefinition": "Large-scale network instability (gating, salience, control, sensory) and the oscillatory signatures that index it, including the excitation–inhibition vector.",
+      "equippingUnitIds": [
+        "unit_systems_networks",
+        "unit_oscillations_computation",
+        "unit_measurement_physics",
+        "unit_multiaxial_code"
+      ],
+      "equippingSummary": "Year 2 Q1 (Mesulam; Sporns; Fornito); Year 2 Q2 (Buzsáki; aperiodic activity; E/I balance); Year 2 Q4 (EEG physics); Year 4 Q2 (electrophysiology chapter).",
+      "dependsOnFieldIds": [
+        "field_A",
+        "field_G"
+      ],
+      "dependencyNote": "Depends on A (the central autonomic network is also a network token) and on G (a haemodynamic network value in a patient with vascular disease is capped unless coupling is characterised).",
+      "characteristicErrors": [
+        "Forcing every patient through the triple-network shorthand",
+        "Coding oscillatory tokens without an EEG"
+      ]
+    },
+    {
+      "id": "field_A",
+      "code": "A",
+      "role": "core_axis",
+      "order": 5,
+      "name": "Central autonomic",
+      "plainDefinition": "The dominant autonomic regime—high-gain, low-flexibility, mixed—anchored on heart-rate variability and orthostatic vitals; the cheapest high-yield field in the code.",
+      "equippingUnitIds": [
+        "unit_body_stats",
+        "unit_measurement_physics",
+        "unit_autonomic_systemic"
+      ],
+      "equippingSummary": "Year 1 Q4 (Boron; Benarroch 1993); Year 2 Q4 (autonomic testing; HRV meta-analysis); Year 3 Q2 (Autonomic Neurology; interoception).",
+      "dependsOnFieldIds": [
+        "field_L",
+        "field_N",
+        "field_P"
+      ],
+      "dependencyNote": "Feeds and is fed by L (autonomic load) and interacts with N (CAN-net token) and P (panic family).",
+      "characteristicErrors": [
+        "Coding distress as high-gain without a measurement",
+        "Confusing low-flexibility with depression"
+      ]
+    },
+    {
+      "id": "field_S",
+      "code": "S",
+      "role": "core_axis",
+      "order": 6,
+      "name": "Stage and reset fidelity",
+      "plainDefinition": "Where the current episode sits—first, recurrent with reset, persistent, entrenched—and how well the system returns to baseline; the fast-moving field.",
+      "equippingUnitIds": [
+        "unit_body_stats",
+        "unit_neurodegeneration_fifth_decade",
+        "unit_multiaxial_code"
+      ],
+      "equippingSummary": "Year 1 Q4 (allostasis; recovery); Year 3 Q4 (progression); Year 4 Q2 (stage chapter).",
+      "dependsOnFieldIds": [
+        "field_Sev"
+      ],
+      "dependencyNote": "Orthogonal to Sev and most often confused with it.",
+      "characteristicErrors": [
+        "Writing a measurement into S",
+        "Writing a severe first episode as entrenched",
+        "Treating S as fixed"
+      ]
+    },
+    {
+      "id": "field_P",
+      "code": "P",
+      "role": "core_axis",
+      "order": 7,
+      "name": "Predominant output family",
+      "plainDefinition": "What the patient is visibly emitting now—psychosis-weighted, high-gain threat, depression-spectrum, sensory amplification, migraine–autonomic–vascular, behavioural-dysexecutive, overuse families—as phenotype, not essence.",
+      "equippingUnitIds": [
+        "unit_systems_networks",
+        "unit_autonomic_systemic",
+        "unit_outputs_treatment"
+      ],
+      "equippingSummary": "Year 2 Q1 (perception, movement, emotion); Year 3 Q2 (output states of the body); Year 4 Q3 (output-family chapters).",
+      "dependsOnFieldIds": [
+        "field_D",
+        "field_L",
+        "field_G",
+        "field_N",
+        "field_A"
+      ],
+      "dependencyNote": "Depends on everything upstream and explains nothing by itself.",
+      "characteristicErrors": [
+        "Treating P as a diagnosis",
+        "Defaulting to the mixed token when uncertain",
+        "Scoring family dominance from symptom intensity"
+      ]
+    },
+    {
+      "id": "field_X",
+      "code": "X",
+      "role": "core_axis",
+      "order": 8,
+      "name": "Coexisting independent disease",
+      "plainDefinition": "A disease process the primary architecture does not explain—autoimmune encephalitis, epilepsy, demyelination, a structural lesion, sleep apnoea, a nutritional deficiency, a prodromal neurodegeneration—with its certainty status.",
+      "equippingUnitIds": [
+        "unit_genome_immune",
+        "unit_autonomic_systemic",
+        "unit_neurodegeneration_fifth_decade"
+      ],
+      "equippingSummary": "Year 1 Q3 (immunology); Year 3 Q2 (autoimmune encephalitis; inborn errors; internal medicine); Year 3 Q4 (biological staging of neurodegeneration).",
+      "dependsOnFieldIds": [
+        "field_Sev"
+      ],
+      "dependencyNote": "The anti-over-unification safeguard; opened automatically when Sev defaults to G or H.",
+      "characteristicErrors": [
+        "Opening X for every comorbidity",
+        "Closing X before the workup is complete"
+      ]
+    },
+    {
+      "id": "field_GEN",
+      "code": "GEN",
+      "role": "core_axis",
+      "order": 9,
+      "name": "Genetic modifier",
+      "plainDefinition": "The genetic context—polygenic score with its discovery ancestry, rare variants with direction of effect and classification, copy-number variants, pharmacogenomics, HLA, somatic findings—as a modifier of priors, not a diagnosis.",
+      "equippingUnitIds": [
+        "unit_genome_immune",
+        "unit_development_evolution",
+        "unit_genetics_depth_drugs"
+      ],
+      "equippingSummary": "Year 1 Q3 (Strachan and Read; omnigenic; ACMG; PRS portability); Year 2 Q3 (evolution; Reich; ancient DNA); Year 3 Q3 (genetics in depth; CPIC).",
+      "dependsOnFieldIds": [
+        "field_C_Tier"
+      ],
+      "dependencyNote": "Shifts the prior on every other field; interacts with C-Tier to enforce ancestry portability honesty.",
+      "characteristicErrors": [
+        "Confusing tested-and-negative with not-tested",
+        "Interpreting a score built in one ancestry as if it applied to another",
+        "Writing microglial states here"
+      ]
+    },
+    {
+      "id": "field_Sev",
+      "code": "Sev",
+      "role": "core_axis",
+      "order": 10,
+      "name": "Lifespan severity",
+      "plainDefinition": "The letter A to H: the age at which the process is expected to become incompatible with life, integrating genetic–developmental load and trajectory; slow-moving; provisional when assigned from onset alone.",
+      "equippingUnitIds": [
+        "unit_development_evolution",
+        "unit_genetics_depth_drugs",
+        "unit_neurodegeneration_fifth_decade"
+      ],
+      "equippingSummary": "Year 2 Q3 (development; lifespan charts); Year 3 Q3 (monogenic exemplars; the two engines); Year 3 Q4 (neurodegeneration; Tenet 5).",
+      "dependsOnFieldIds": [
+        "field_S",
+        "field_X"
+      ],
+      "dependencyNote": "Orthogonal to S and to current symptom severity; defaulting to G or H automatically opens X.",
+      "characteristicErrors": [
+        "Reading Sev as a prognosis",
+        "Defaulting an adult presentation to the middle letter when the fifth-decade rule applies"
+      ]
+    },
+    {
+      "id": "field_C_Tier",
+      "code": "C-Tier",
+      "role": "overlay",
+      "order": 11,
+      "name": "Evidence overlay",
+      "plainDefinition": "The tier of the evidence that actually anchors the code: bedside only, broad medical clarification, hypothesis-directed, or specialty laboratory and research-grade.",
+      "equippingUnitIds": [
+        "unit_body_stats",
+        "unit_measurement_physics",
+        "unit_multiaxial_code"
+      ],
+      "equippingSummary": "Year 1 Q4 (statistics; the bias autopsy); Year 2 Q4 (what each instrument can support); Year 4 Q2 (tiered testing).",
+      "dependsOnFieldIds": [],
+      "dependencyNote": "Governs the honesty of every other field.",
+      "characteristicErrors": [
+        "Tier inflation",
+        "Omitting the overlay"
+      ]
+    }
+  ],
+  "crossFieldInteractions": [
+    {
+      "id": "interaction_s_vs_sev",
+      "fieldIds": [
+        "field_S",
+        "field_Sev"
+      ],
+      "title": "Stage (S) vs. Lifespan Severity (Sev)",
+      "explanation": "S records where the current episode sits and how well the system resets—it moves in weeks. Sev records which disease configuration the patient carries on the A–H lifespan continuum—it moves, if at all, as an event. A patient can remain Sev:F for forty years while passing through S1, S2, S3, and back to S2."
+    },
+    {
+      "id": "interaction_l_vs_g",
+      "fieldIds": [
+        "field_L",
+        "field_G"
+      ],
+      "title": "Load Vector (L) vs. Interface (G)",
+      "explanation": "Peripheral facts (raised CRP, post-infectious onset, systemic autoimmunity) live in the inflammatory token of L. G records central tissue ecology (glial state, barrier, coupling, clearance) and its evidenced track requires instruments seeing the central compartment. A plasma glial marker populates the glial-state sub-token only as a proxy, one tier below the assay."
+    },
+    {
+      "id": "interaction_gen_vs_ctier",
+      "fieldIds": [
+        "field_GEN",
+        "field_C_Tier"
+      ],
+      "title": "Genetic Modifier (GEN) vs. Evidence Overlay (C-Tier)",
+      "explanation": "A polygenic score built in a European discovery sample loses accuracy continuously with genetic distance (Ding et al., 2023), and South Asian population structure (Reich, 2018) makes that distance non-trivial and non-uniform. The codebook therefore caps such a score at the lowest instrumented tier regardless of sequencing cost."
+    }
+  ]
+}

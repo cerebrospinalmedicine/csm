@@ -1,0 +1,70 @@
+{
+  "figures": [
+    {
+      "id": "fig_h1",
+      "code": "Figure H.1",
+      "type": "infographic",
+      "title": "The lifespan ribbon",
+      "chapterRef": "Chapter 1.3",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "A single horizontal band runs from conception at the left edge to death at the right edge, marked in decades. Above the band, familiar diagnostic labels appear as flags planted at typical award ages — autism and attention-deficit presentations in childhood, psychosis and mania in late adolescence, depression, anxiety, and compulsion in young adulthood, migraine, pain, and dysautonomia in the middle decades, late-onset depression and behavioural change in the sixth decade, dementia in the eighth. Below the band, a second set of labels runs continuously: the same genetic–developmental substrate drawn as a thick line shifting from blue (development) to red (degeneration) with no seam. Eight short vertical ticks, lettered A to H, mark ages at which the process becomes incompatible with life (A in the first trimester, H in the eighth decade).",
+      "caption": "The flags above the band are what psychiatry names; the line below the band is what cerebrospinal medicine treats."
+    },
+    {
+      "id": "fig_h2",
+      "code": "Figure H.2",
+      "type": "diagram",
+      "title": "The cerebrospinal systems cascade",
+      "chapterRef": "Chapter 1.3",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "Drawn as a ring rather than a chain. Eight nodes arranged in a circle — load, cellular stress, hazard signalling, glial–interface shift, fluid clearance, oscillatory and network instability, central autonomic set-point drift, phenotype — connected by clockwise arrows. Four additional external entry arrows enter at different nodes: channelopathy (excitability), autoimmune encephalitis (hazard signalling), vascular–metabolic strain (interface), and developmental mispatterning (substrate underneath the whole ring). A dashed feedback arrow runs from phenotype back to load, labelled 'sleep loss, substance use, autonomic surge', showing why chronicity is self-sustaining. Nothing implies a single starting point.",
+      "caption": "The recurrent systems cascade drawn as a ring with multiple entry points and a self-sustaining feedback loop."
+    },
+    {
+      "id": "fig_h3",
+      "code": "Figure H.3",
+      "type": "infographic",
+      "title": "The daily hour and weekly rhythm",
+      "chapterRef": "Chapter 3.9",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "A clock face divided into four unequal sectors: 40 minutes reading a mechanism chapter, 10 minutes retrieval writing with the book closed, 5 minutes vocabulary cards, 5 minutes paper-note file. A second smaller clock shows the weekly rhythm: six daily hours, one two-hour essay slot, one patient-in-state page. A third shows the monthly teach-back.",
+      "caption": "Ten to fifteen textbook pages an hour; one primary paper per ninety minutes; three hundred hours a year at one hour a day."
+    },
+    {
+      "id": "fig_h4",
+      "code": "Figure H.4",
+      "type": "infographic",
+      "title": "The four-year spiral staircase",
+      "chapterRef": "Part III (end of Year 4)",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "The four-year map drawn as a spiral staircase viewed from above: four turns for four years, each divided into four quarters. Innermost turn: molecules and cells; second: systems and development; third: disease and body; outermost: the code and the clinic. Radial lines connect recurring themes across turns (e.g., glia from Alberts in Turn 1, Verkhratsky & Butt / Ransohoff in Turn 3, to the G field in Turn 4) to illustrate spacing.",
+      "caption": "The staircase can be climbed in two years at two hours a day, and no step can be skipped on the outer turn."
+    },
+    {
+      "id": "fig_h5",
+      "code": "Figure H.5",
+      "type": "diagram",
+      "title": "The ten fields of the multiaxial cerebrospinal code",
+      "chapterRef": "Part III (end of Year 4)",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "Ten labelled boxes in a row — D, L, G, N, A, S, P, X, GEN, Sev — with the evidence-tier overlay (C-Tier) as a translucent band across all ten. Beneath each box, upward arrows from the four-year map list the curriculum blocks that equip the reader to fill it (e.g., G from Year 1 immunology, Year 2 measurement physics, Year 3 glia/interface; GEN from Year 1 genetics, Year 2 evolution, Year 3 genetics in depth; Sev from Year 2 development and Year 3 neurodegeneration).",
+      "caption": "Visual map of Chapter 6: which curriculum blocks equip you to populate each field of the multiaxial code."
+    },
+    {
+      "id": "fig_h6",
+      "code": "Figure H.6",
+      "type": "infographic",
+      "title": "Curriculum-to-code competency matrix",
+      "chapterRef": "Chapter 6",
+      "status": "spec_only",
+      "assetPath": null,
+      "specification": "A matrix with the ten fields of the code as columns and the sixteen quarters of the four-year plan as rows. Each cell is shaded on a three-step scale — light (prerequisites), medium (mechanism), dark (measurement or coding) — showing progression (e.g., G darkens in Year 3; C-Tier is never light after Year 1). A side panel lists the three cross-field interactions (S vs. Sev, L vs. G, GEN vs. C-Tier) as paired arrows between columns.",
+      "caption": "How each of the sixteen quarters builds prerequisite, mechanistic, or measurement competence across the ten code fields."
+    }
+  ]
+}

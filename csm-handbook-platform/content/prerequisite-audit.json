@@ -1,0 +1,189 @@
+{
+  "title": "The Prerequisite Audit",
+  "sourceChapter": "Chapter 2.2",
+  "instructions": "Write your answers in one paragraph each, from memory, without looking anything up, and keep them to reread in your fourth year. The point is to identify which Year 1 reactivation blocks you can compress to a minimum of one week and which gaps you must fill in full.",
+  "items": [
+    {
+      "id": "audit_membrane_physiology",
+      "order": 1,
+      "domain": "Membrane physiology",
+      "question": "Explain why a neuron's resting potential sits near the potassium equilibrium potential and what happens to excitability when extracellular potassium rises.",
+      "remediationText": "Year 1, Quarter 1: Kandel, the chapters on ion channels and membrane potential.",
+      "remediationUnitId": "unit_cell_energy",
+      "remediationRefIds": [
+        "ref_kandel_2021"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_cell_signalling",
+      "order": 2,
+      "domain": "Cell signalling",
+      "question": "Trace one G-protein-coupled receptor from ligand binding to a change in gene transcription, naming the second messenger, the kinase, and the transcription factor.",
+      "remediationText": "Year 1, Quarter 1: Alberts, the cell-signalling chapter; then Nestler, the signal-transduction chapters.",
+      "remediationUnitId": "unit_cell_energy",
+      "remediationRefIds": [
+        "ref_alberts_2022",
+        "ref_nestler_2020"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_energy_metabolism",
+      "order": 3,
+      "domain": "Energy metabolism",
+      "question": "State what fuels the brain uses in the fed state, in fasting, and under ketosis, and where in the cell each is oxidised.",
+      "remediationText": "Year 1, Quarter 1: Lehninger, the metabolism chapters; Alberts, the mitochondrion chapter.",
+      "remediationUnitId": "unit_cell_energy",
+      "remediationRefIds": [
+        "ref_nelson_2021",
+        "ref_alberts_2022"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_neuroanatomy",
+      "order": 4,
+      "domain": "Neuroanatomy",
+      "question": "Localise a lesion producing a right homonymous hemianopia, right hemiparesis sparing the face, and fluent aphasia; then explain why the combination is unlikely.",
+      "remediationText": "Year 1, Quarter 2: Blumenfeld, worked from the first chapter.",
+      "remediationUnitId": "unit_synapse_anatomy_pharm",
+      "remediationRefIds": [
+        "ref_blumenfeld_2022"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_synaptic_physiology",
+      "order": 5,
+      "domain": "Synaptic physiology",
+      "question": "Explain long-term potentiation at a molecular level and say why NMDA receptors are called coincidence detectors.",
+      "remediationText": "Year 1, Quarter 2: Kandel, the synaptic transmission chapters.",
+      "remediationUnitId": "unit_synapse_anatomy_pharm",
+      "remediationRefIds": [
+        "ref_kandel_2021"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_genetics",
+      "order": 6,
+      "domain": "Genetics",
+      "question": "Explain what a genome-wide association study measures, what a polygenic score is, and why a score built in one ancestry loses accuracy in another.",
+      "remediationText": "Year 1, Quarter 3: Strachan and Read; then Ding and colleagues (2023).",
+      "remediationUnitId": "unit_genome_immune",
+      "remediationRefIds": [
+        "ref_strachan_2018",
+        "ref_ding_2023"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_immunology",
+      "order": 7,
+      "domain": "Immunology",
+      "question": "Describe how a pattern-recognition receptor on a myeloid cell converts tissue damage into a cytokine signal, and name two routes by which that signal reaches the brain.",
+      "remediationText": "Year 1, Quarter 3: Janeway, the innate immunity chapters; Tracey (2002).",
+      "remediationUnitId": "unit_genome_immune",
+      "remediationRefIds": [
+        "ref_murphy_2022",
+        "ref_tracey_2002"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_autonomic_physiology",
+      "order": 8,
+      "domain": "Autonomic physiology",
+      "question": "Describe the baroreflex arc, say what heart-rate variability measures, and explain why standing up is a stress test.",
+      "remediationText": "Year 1, Quarter 4: Boron and Boulpaep; Benarroch (1993).",
+      "remediationUnitId": "unit_body_stats",
+      "remediationRefIds": [
+        "ref_boron_2017",
+        "ref_benarroch_1993"
+      ],
+      "canCompressYear1Unit": true
+    },
+    {
+      "id": "audit_statistics",
+      "order": 9,
+      "domain": "Statistics",
+      "question": "Explain what a p value is not, what a confidence interval is, and why a study of twenty subjects that finds a large effect is more likely to be wrong than one of two thousand that finds a small one.",
+      "remediationText": "Year 1, Quarter 4: Motulsky; Greenland and colleagues (2016); Button and colleagues (2013).",
+      "remediationUnitId": "unit_body_stats",
+      "remediationRefIds": [
+        "ref_motulsky_2018",
+        "ref_greenland_2016",
+        "ref_button_2013"
+      ],
+      "canCompressYear1Unit": false,
+      "nonSkippableNote": "Per Chapter 4.4, the statistics block may not be skipped."
+    },
+    {
+      "id": "audit_development",
+      "order": 10,
+      "domain": "Development",
+      "question": "Describe how cortical layers are generated in sequence and how synapse density changes from birth to twenty-five.",
+      "remediationText": "Year 2, Quarter 3: Sanes, Reh, Harris and Landgraf; Rakic (2009).",
+      "remediationUnitId": "unit_development_evolution",
+      "remediationRefIds": [
+        "ref_sanes_2019",
+        "ref_rakic_2009"
+      ],
+      "canCompressYear1Unit": false
+    },
+    {
+      "id": "audit_evolution",
+      "order": 11,
+      "domain": "Evolution",
+      "question": "Explain why alleles that raise the risk of schizophrenia are not eliminated by natural selection.",
+      "remediationText": "Year 2, Quarter 3: Keller (2018); Nesse (2019).",
+      "remediationUnitId": "unit_development_evolution",
+      "remediationRefIds": [
+        "ref_keller_2018",
+        "ref_nesse_2019"
+      ],
+      "canCompressYear1Unit": false
+    },
+    {
+      "id": "audit_networks",
+      "order": 12,
+      "domain": "Networks",
+      "question": "Say what a hub is in a brain network, why hubs are vulnerable, and why a \"network\" seen in a scan is not an anatomical object.",
+      "remediationText": "Year 2, Quarter 1: Sporns (2010); Crossley and colleagues (2014).",
+      "remediationUnitId": "unit_systems_networks",
+      "remediationRefIds": [
+        "ref_sporns_2010",
+        "ref_crossley_2014"
+      ],
+      "canCompressYear1Unit": false
+    },
+    {
+      "id": "audit_glia",
+      "order": 13,
+      "domain": "Glia",
+      "question": "Name four microglial state programmes and say why the M1/M2 binary was retired.",
+      "remediationText": "Year 3, Quarter 1: Verkhratsky and Butt; Ransohoff (2016); Paolicelli and colleagues (2022).",
+      "remediationUnitId": "unit_glia_interface",
+      "remediationRefIds": [
+        "ref_verkhratsky_2023",
+        "ref_ransohoff_2016",
+        "ref_paolicelli_2022"
+      ],
+      "canCompressYear1Unit": false
+    },
+    {
+      "id": "audit_reading",
+      "order": 14,
+      "domain": "Reading",
+      "question": "Read a primary paper and write, in a hundred words, its question, its design, its result, its effect size, and its weakest link.",
+      "remediationText": "Chapter 3 of this handbook, from the first week.",
+      "remediationUnitId": null,
+      "remediationProseRef": "ch03-how-to-read.md",
+      "remediationRefIds": [
+        "ref_keshav_2007"
+      ],
+      "canCompressYear1Unit": false
+    }
+  ]
+}

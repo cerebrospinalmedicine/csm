@@ -1,0 +1,22 @@
+{
+  "handbookTitle": "Learning Cerebrospinal Medicine",
+  "handbookSubtitle": "A Four-Year Reading Handbook for the Postgraduate in Psychiatry — from the MBBS baseline to the multiaxial cerebrospinal code",
+  "companionTo": "Cerebrospinal Medicine",
+  "handbookVersion": "1.0",
+  "publicationDate": "2026-10",
+  "codebookVersion": "CSM.v1.1",
+  "targetAudience": "First-year postgraduate in psychiatry holding an MBBS",
+  "paceDefaults": {
+    "dailyHoursMin": 1,
+    "dailyHoursMax": 2,
+    "studyDaysPerWeek": 6,
+    "workingWeeksPerYear": 48,
+    "annualBufferWeeks": 4,
+    "totalPlanWeeks": 204,
+    "textbookPagesPerHourMin": 10,
+    "textbookPagesPerHourMax": 15,
+    "primaryPaperMinutes": 90,
+    "weeklyEssayHours": 2
+  },
+  "dataSchemaVersion": "1.0.0"
+}
